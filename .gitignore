@@ -1,0 +1,12 @@
+# Build artifacts
+bin/
+obj/
+
+# IDE / editor
+.vs/
+.idea/
+*.user
+*.suo
+
+# WorkBuddy workspace data
+.workbuddy/
